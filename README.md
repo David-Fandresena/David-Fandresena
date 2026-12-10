@@ -57,9 +57,9 @@ const david = {
 
 <div align="center">
 
-[![Portfolio](https://david-jade-beta.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TON-PROFIL)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ton.email@example.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-6366f1?style=for-the-badge&logo=vercel&logoColor=white)](https://david-jade-beta.vercel.app/)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://web.facebook.com/fandresena.mahefa.18)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](andriamahefasond@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer" width="100%" />
 
