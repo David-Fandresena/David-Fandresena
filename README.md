@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Andriamahefason%20David&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Étudiant%20en%20développement%20web%20•%20Madagascar%20🇲🇬&descAlignY=58&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Andriamahefason%20David&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Étudiant%20en%20développement%20web%20et%20mobile•%20Madagascar%20🇲🇬&descAlignY=58&descSize=16" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Développeur+web+Full-Stack+👨‍💻;Étudiant+à+l'ISPM+🎓;À+la+recherche+d'un+stage+🚀;Let's+connect+🤝" alt="Typing SVG" />
@@ -67,14 +67,6 @@ const david = {
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=David-Fandresena&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 <img height="170" src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=tokyonight&no-frame=true&row=1&column=3" />
 
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/David-Fandresena/David-Fandresena/output/github-contribution-grid-snake-dark.svg" alt="Snake" />
 </div>
 
 ---
