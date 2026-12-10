@@ -53,22 +53,6 @@ const david = {
 
 ---
 
-## 📊 Statistiques GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=David-Fandresena&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=David-Fandresena&theme=tokyonight&hide_border=true&background=0d1117" />
-
-<br/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=David-Fandresena&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
-<img height="170" src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=tokyonight&no-frame=true&row=1&column=3" />
-
-</div>
-
----
-
 ## 📫 Me contacter
 
 <div align="center">
