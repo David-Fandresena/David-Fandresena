@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Andriamahefason%20David&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Étudiant%20en%20développement%20web%20et%20mobile•%20Madagascar%20🇲🇬&descAlignY=58&descSize=16" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Andriamahefason%20David&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Étudiant%20en%20Système%20informatique%20,%20electronique%20et%20IA•%20Madagascar%20🇲🇬&descAlignY=58&descSize=16" width="100%" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Développeur+web+Full-Stack+👨‍💻;Étudiant+à+l'ISPM+🎓;À+la+recherche+d'un+stage+🚀;Let's+connect+🤝" alt="Typing SVG" />
