@@ -19,7 +19,7 @@
 const david = {
   location: "Tamatave, Madagascar 🇲🇬",
   education: "ISPM - Systèmes informatiques & électronique",
-  currentFocus: "Développement web Full-Stack",
+  currentFocus: "Développement web Full-Stack/mobile/Automatisation",
   lookingFor: "Stage en informatique 🎯",
   funFact: "Je transforme le café ☕ en code !"
 };
