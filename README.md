@@ -53,6 +53,16 @@ const david = {
 </div>
 
 ---
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/David-Fandresena/David-Fandresena/output/github-snake-dark.svg" />
+    <img alt="Snake" src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-snake.svg" />
+  </picture>
+</div>
 
 ## 📫 Me contacter
 
