@@ -27,7 +27,7 @@ const david = {
 
 - 🔭 Je travaille sur mes projets web et mon portfolio
 - 🌱 J'apprends de nouvelles technologies chaque jour
-- 💬 Parle-moi de développement web !
+- 💬 Parle-moi de développement web et mobile!
 
 ---
 
